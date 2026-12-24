@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: botorch
-  version: "0.18.1"
+  version: "0.19.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,10 +10,10 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/botorch-${{ version }}.tar.gz
-  sha256: f3e444efae2622b3ad88a5efe1859583ba2cd0913761f76677a189b2fd1aee99
+  sha256: 92bd8b337a9ca34a15f3c2881de6fb7619f30dcbb90b6846fadc1ab30d9332a3
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script:
     # ninja is only used by an optional torch.cpp_extension JIT path
